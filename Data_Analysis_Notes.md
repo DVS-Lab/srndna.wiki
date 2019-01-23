@@ -63,9 +63,11 @@ To run these, open the 'templates' folder listed in the left-hand side of the sc
 
 
 
-# 4. Convert *_events.tsv files to 3-column files (compatible with FSL) using Tom Nichols’ BIDSto3col.sh script.  This script is wrapped into our pipeline using bash gen_3col_files.sh $sub
+# 4. Convert *_events.tsv files to 3-column files (compatible with FSL) using Tom Nichols’ BIDSto3col.sh script.
 
-**WHY? **This will convert a BIDS event TSV file to a 3 column FSL file, which we will need for our next step.
+This script is wrapped into our pipeline using bash gen_3col_files.sh $sub
+
+**WHY?** This will convert a BIDS event TSV file to a 3 column FSL file, which we will need for our next step.
 To do this, make sure you are in the /data/projects/srndna path.
 
 
