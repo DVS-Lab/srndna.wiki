@@ -50,7 +50,9 @@ _2:_ If the files were downloaded directly from XNAT.
 
 **WHY?** This places all of our bonus money data in our bids folder, which will help us keep track of how much bonus money we gave our scanned participants.
 Open Matlab from the Command Prompt.  To do this, run the command matlab &, which can be done from wherever you are in the directory.
+
 **matlab:** opens Matlab
+
 **&:** allows you to access the Command Prompt without ending the Matlab program that you are running.
 
 Once in Matlab, you should be able to run the following:
