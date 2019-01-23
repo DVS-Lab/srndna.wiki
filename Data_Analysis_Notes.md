@@ -21,7 +21,7 @@ The DICOM files should be moved to /data/projects/srndna/dicoms/SMITH-AgingDM-SU
 
 **WHY?** Wrapper command runs 3 separate scripts.
 
-Run heudiconv to convert dicoms to BIDS using bash run_heudiconv.sh $sub $xnat $nruns.
+1. Run heudiconv to convert dicoms to BIDS using bash run_heudiconv.sh $sub $xnat $nruns.
 
 **Heudiconv:** A flexible DICOM converter for organizing brain imaging data into structured directory layouts.
 
@@ -29,9 +29,9 @@ Run heudiconv to convert dicoms to BIDS using bash run_heudiconv.sh $sub $xnat $
 
 Heudiconv (which stands for heuristics DICOM converter) is how we are going to transfer our imaging files (which are in DICOM format) into BIDS format, which will allow us to run the rest of our analyses on the imaging files.
 
-Run PyDeface to remove the face from the anats. This is done using bash run_pydeface.sh $sub. We need to anonymize our data. Some of the commands that we run automatically share the output files to a database for other researchers to use. Data that is posted online can't be traced back to a specific subject, which is why we need to make sure that our participants cannot be identified through their anatomical scans.
+2. Run PyDeface to remove the face from the anats. This is done using bash run_pydeface.sh $sub. We need to anonymize our data. Some of the commands that we run automatically share the output files to a database for other researchers to use. Data that is posted online can't be traced back to a specific subject, which is why we need to make sure that our participants cannot be identified through their anatomical scans.
 
-Run mriqc and fmriprep using bash run_mriqc.sh $sub and bash run_fmriprep.sh $sub, respectively.
+3. Run mriqc and fmriprep using bash run_mriqc.sh $sub and bash run_fmriprep.sh $sub, respectively.
 
 Both of these data preprocessing pipelines help us read our data visually and gives us qualitative data related to our scans. This is what is going to allow us to analyze our functional scans.
 This is going to be done in the Command Prompt.  Before running anything, make sure that you are in the path of the run_prestats.sh command.  This is found in /data/projects/srndna.
