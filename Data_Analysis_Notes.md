@@ -22,11 +22,14 @@ The DICOM files should be moved to /data/projects/srndna/dicoms/SMITH-AgingDM-SU
 **WHY?** Wrapper command runs 3 separate scripts.
 
 Run heudiconv to convert dicoms to BIDS using bash run_heudiconv.sh $sub $xnat $nruns.
-Heudiconv: A flexible DICOM converter for organizing brain imaging data into structured directory layouts.
+
+**Heudiconv:** A flexible DICOM converter for organizing brain imaging data into structured directory layouts.
+
 **BIDS:** a format for organizing and describing outputs of neuroimaging experiments.
+
 Heudiconv (which stands for heuristics DICOM converter) is how we are going to transfer our imaging files (which are in DICOM format) into BIDS format, which will allow us to run the rest of our analyses on the imaging files.
-Run PyDeface to remove the face from the anats. This is done using bash run_pydeface.sh $sub.
-We need to anonymize our data. Some of the commands that we run automatically share the output files to a database for other researchers to use. Data that is posted online can't be traced back to a specific subject, which is why we need to make sure that our participants cannot be identified through their anatomical scans.
+
+Run PyDeface to remove the face from the anats. This is done using bash run_pydeface.sh $sub. We need to anonymize our data. Some of the commands that we run automatically share the output files to a database for other researchers to use. Data that is posted online can't be traced back to a specific subject, which is why we need to make sure that our participants cannot be identified through their anatomical scans.
 
 Run mriqc and fmriprep using bash run_mriqc.sh $sub and bash run_fmriprep.sh $sub, respectively.
 
