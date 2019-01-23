@@ -29,7 +29,9 @@ The DICOM files should be moved to /data/projects/srndna/dicoms/SMITH-AgingDM-SU
 
 Heudiconv (which stands for heuristics DICOM converter) is how we are going to transfer our imaging files (which are in DICOM format) into BIDS format, which will allow us to run the rest of our analyses on the imaging files.
 
-2. Run PyDeface to remove the face from the anats. This is done using bash run_pydeface.sh $sub. We need to anonymize our data. Some of the commands that we run automatically share the output files to a database for other researchers to use. Data that is posted online can't be traced back to a specific subject, which is why we need to make sure that our participants cannot be identified through their anatomical scans.
+2. Run PyDeface to remove the face from the anats. This is done using bash run_pydeface.sh $sub.
+
+We need to anonymize our data. Some of the commands that we run automatically share the output files to a database for other researchers to use. Data that is posted online can't be traced back to a specific subject, which is why we need to make sure that our participants cannot be identified through their anatomical scans.
 
 3. Run mriqc and fmriprep using bash run_mriqc.sh $sub and bash run_fmriprep.sh $sub, respectively.
 
