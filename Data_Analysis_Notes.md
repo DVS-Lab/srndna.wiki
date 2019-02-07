@@ -42,10 +42,6 @@ This is going to be done in the Command Prompt.  Before running anything, make s
 
 **$xnat** - indicates whether the data were downloaded from XNAT (1) or transferred directly on disk (0).
 
-_1:_ If the files were placed onto the computer manually.
-
-_2:_ If the files were downloaded directly from XNAT.
-
 **$nruns** - indicates how many rounds of the trust game were conducted.Necessary because some subjects will not have the full set of five runs for the trust task. 
 
 **Note:** this is going to take a Mississippi minute (2-3 hours). Go get coffee and call your family while you wait for this to finish running.
