@@ -47,20 +47,19 @@ This is going to be done in the Command Prompt.  Before running anything, make s
 **Note:** this is going to take a Mississippi minute (2-3 hours). Go get coffee and call your family while you wait for this to finish running.
 
 
-# 3. Run convert*BIDS.m scripts to place events files in bids folder.  Note, this is a Matlab script.
+# 3. Run pay_subject(subnum) in Matlab to place events files in bids folder.
 
 **WHY?** This places all of our bonus money data in our bids folder, which will help us keep track of how much bonus money we gave our scanned participants.
-Open Matlab from the Command Prompt.  To do this, run the command matlab &, which can be done from wherever you are in the directory.
+Open Matlab from the Command Prompt. To do this, run the command matlab &, which can be done from wherever you are in the directory.
 
 **matlab:** opens Matlab
 
 **&:** allows you to access the Command Prompt without ending the Matlab program that you are running.
 
-Once in Matlab, you should be able to run the following:
+Once in Matlab, you should be able to run pay_subject(subnum), which will automatically do the following:
 convertSharedReward_BIDS.m
 convertTrust_BIDS.m
 convertUG_BIDS.m
-To run these, open the 'templates' folder listed in the left-hand side of the screen.  From there, open the three .m files so that they appear in the editor screen.  Underneath each .m file, go to the Command Window and run the code listed at the top of the editor screen beside function.  Make sure to insert the subject ID in place of subj.
 
 
 
@@ -86,3 +85,6 @@ L1_task-ultimateum_model-01.sh (2 runs)
 
 For each of these tasks, make sure to run through each individual run (number of runs listed above).
 **Note:** this will NOT run unless you’ve done all the other steps.
+
+
+# 6. Display the runall_L2stats.sh script and edit the two for subrun in lines to include the appropriate subject numbers and trust runs they had.
